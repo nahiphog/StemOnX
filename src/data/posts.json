@@ -1,0 +1,480 @@
+[
+  {
+    "id": "2135847190467641383",
+    "username": "AnthropicAI",
+    "name": "Anthropic",
+    "subject": "Math",
+    "createdAt": "2026-12-23T21:17:06.000Z",
+    "likes": 1644,
+    "reposts": 173,
+    "quotes": 61,
+    "replies": 172,
+    "views": 141913,
+    "text": "Mathematician David Jordan has been working with us to formalize his field, quantum topology (which used to be almost entirely unrepresented in Lean).\n\nIn this post, he describes the methods that produced this library of high-quality formal mathematics.\n\nhttps://t.co/POe7de2Eqf",
+    "links": [
+      {
+        "url": "https://www.anthropic.com/research/tools-for-a-golden-library",
+        "kind": "article",
+        "label": "Anthropic research"
+      }
+    ]
+  },
+  {
+    "id": "2135848386561819009",
+    "username": "stevenstrogatz",
+    "name": "Steven Strogatz",
+    "subject": "Math",
+    "createdAt": "2026-12-23T21:21:52.000Z",
+    "likes": 104,
+    "reposts": 12,
+    "quotes": 2,
+    "replies": 26,
+    "views": 9172,
+    "text": "Chess is going strong in the age of AI. Will the same be true for math?\n\nI’ve been hearing lots of people invoking chess as an analogy for the future of math.\n\nAccording to this hopeful argument, there’s nothing to worry about -- the best computers have been beating the best humans for decades, and so what? Chess is more popular than ever! Maybe the future is equally bright for math, and all we need is for the mathematicians to get over themselves and stop kvetching. The golden age is coming. Stop being elitist gatekeepers and Luddites. Suck it up!\n\nAs you can already tell, I’m skeptical of this argument, and I want to explain why. But there are some aspects of the analogy between chess and math that are very interesting and ultimately enlightening and convincing. I want to give them a fair shake as well. And to do all that, I think it helps to tease out a few distinctions.\n\nThree roles\n\nMy main concern with the way the analogy is often used: I believe people who invoke the math/chess analogy often overlook or glide right past the very different impact that AI will have on humans in three roles that occur in both activities. Let’s call those roles amateurs, teachers, and practitioners.\n\n1. Amateurs: People who play chess, watch chess, do math, or play with math, literally for the love of it.\n\n2. Teachers: Coaches, professors, writers, or anyone else devoted to helping others love or appreciate or get better at playing chess or exploring math.\n\n3. Practitioners: Professional chess players and research mathematicians.\n\nMy claims\n\nI agree that the future is bright for both amateur chess players and fans and for amateur (aka recreational) mathematicians, and that AI doesn’t hurt us in either domain.\n\nBut the future seems hazier for human teachers of both chess and math, and appears downright gloomy for human research mathematicians, yet remains perfectly sunny for human chess professionals.\n\nBottom line: the analogy works for amateurs, is unclear for teachers, and fails for practitioners.\n\nI could say a lot more in subsequent tweets, but that was my main point.\n\nNotice that I’m talking about the future of human mathematicians and chess players, not the future of math and chess themselves. Mathematics could enter a golden age, with tremendous benefits for humankind, even as human research mathematicians become obsolete.\n\nIn case you are wondering why I care about this math/chess analogy, I’ve been in love with math since childhood and have devoted my professional life to it; if you’re so inclined, you can calibrate me on Wikipedia or skim my personal website. As for chess, I’m neither a grandmaster nor a fish. About fifty years ago, I played third board for the Princeton team, behind Ken Regan and Mark Ginsburg, who went on to become International Masters. I was rated 2100 Elo back then, and these days I'm rated over 2300 on Lichess in bullet, blitz, and rapid.\n\nLet me know if you’d like to hear further thoughts. I’d have a lot more to get off my chest about how chess is like math, or not like math, and what that suggests for the future of both in the age of AI.\n\nAnd I’d be curious to hear what you all are thinking.",
+    "links": []
+  },
+  {
+    "id": "2135866924303331561",
+    "username": "benantieau",
+    "name": "Benjamin Antieau",
+    "subject": "Math",
+    "createdAt": "2026-12-23T22:35:31.000Z",
+    "likes": 34,
+    "reposts": 5,
+    "quotes": 2,
+    "replies": 0,
+    "views": 2591,
+    "text": "Wow, the new formalizations from David Jordan and Anthropic include the cobordism hypothesis, the tangle hypothesis, and geometric Langlands!\n\nhttps://t.co/NuAhlfAkhq",
+    "links": [
+      {
+        "url": "https://www.anthropic.com/research/tools-for-a-golden-library",
+        "kind": "article",
+        "label": "Anthropic research"
+      }
+    ]
+  },
+  {
+    "id": "2135620702267158702",
+    "username": "IITKanpur",
+    "name": "Indian Institute of Technology Kanpur",
+    "subject": "Math",
+    "createdAt": "2026-12-23T06:17:07.000Z",
+    "likes": 149,
+    "reposts": 35,
+    "quotes": 0,
+    "replies": 4,
+    "views": 5319,
+    "text": "A mathematical breakthrough from IIT Kanpur, made over two decades ago, continues to hold relevance in an era shaped by Artificial Intelligence, cybersecurity and quantum computing.\n\nIn 2002, Prof. @agrawalmanindra, Prof. Neeraj Kayal and Prof. Nitin Saxena developed the AKS Primality Test, the first deterministic polynomial-time algorithm to establish whether a number is prime. Their breakthrough, presented in the paper “PRIMES is in P”, solved a longstanding problem in computational number theory.\n\nIn a feature published in @timesofindia, @NitinInTheory reflects on why this landmark contribution remains significant today, particularly in an age where mathematical certainty and verifiable results matter more than ever.\n\nRead the full story: https://t.co/df01WqUbWy\n\n@cseatiitk | @EduMinOfIndia | @IndiaDST | #IITKanpur #NationalMathematicsDay #Mathematics #ResearchExcellence #AI",
+    "links": [
+      {
+        "url": "https://timesofindia.indiatimes.com/city/kanpur/why-a-two-decade-old-iit-kanpur-breakthrough-still-matters-in-the-age-of-ai/articleshow/136960595.cms",
+        "kind": "article",
+        "label": "Times of India"
+      }
+    ]
+  },
+  {
+    "id": "2135790544638890280",
+    "username": "QuantaMagazine",
+    "name": "Quanta Magazine",
+    "subject": "Math",
+    "createdAt": "2026-12-23T17:32:01.000Z",
+    "likes": 47,
+    "reposts": 11,
+    "quotes": 2,
+    "replies": 4,
+    "views": 4574,
+    "text": "In this special edition of Quanta’s annual breakthroughs series, we trace the extraordinary sequence of discoveries that transformed mathematics in a single year. https://t.co/vFpmI2RvzE",
+    "links": [
+      {
+        "url": "https://www.quantamagazine.org/the-year-mathematics-changed-forever-20261223/",
+        "kind": "article",
+        "label": "Quanta article"
+      }
+    ]
+  },
+  {
+    "id": "2135846294375780474",
+    "username": "ShayneRedford",
+    "name": "Shayne Longpre",
+    "subject": "Math",
+    "createdAt": "2026-12-23T21:13:33.000Z",
+    "likes": 17,
+    "reposts": 3,
+    "quotes": 0,
+    "replies": 2,
+    "views": 1053,
+    "text": "Thrilled to release: Quantum Topology now has a foundation in Lean.\n\nWith mathematician David Jordan (supported by @AnthropicAI) we formalized 421 existing proofs, built on 24,000 new Lean definitions.\n\nReleased as a contribution back to the math community.\n\n1/",
+    "links": []
+  },
+  {
+    "id": "2135538797211168819",
+    "username": "LechMazur",
+    "name": "Lech Mazur",
+    "subject": "Math",
+    "createdAt": "2026-12-23T00:51:40.000Z",
+    "likes": 33,
+    "reposts": 4,
+    "quotes": 2,
+    "replies": 1,
+    "views": 2296,
+    "text": "The boundary of the Mandelbrot set has the same Hausdorff dimension as a filled square. According to a new proof by Manvir Jaswal, it has the same area as a single point.\n\nJaswal has announced solutions to two problems on ProofAtlas’s Dec 22 Top 500 Open Problems in Mathematics (https://t.co/g02hjA0ecE), ranked #32 and #278.\n\nOn December 22, Elliot Glazer released an AI-assisted audit of 314 pages of Jaswal’s work. After supplying corrections and additional arguments, the audit reports finding no remaining mathematical gap in either proof.\n\nLocal connectivity of the Mandelbrot set\n#32 overall · #2 in Probability, Ergodic Theory & Dynamics\n\nStart with zero. Square it, add a fixed number c and repeat.\n\nFor c = −1, the sequence alternates forever between two numbers.\n\n0, −1, 0, −1, 0, −1, …\n\nFor c = −2, it reaches 2 on the second step and stays there forever.\n\n0, −2, 2, 2, 2, 2, …\n\nChange c to −2.000001 and by the 16th step the sequence has passed 416 billion.\n\nAllow c to be any complex number and color its position in the plane black if the sequence stays bounded. The resulting picture is the Mandelbrot set.\n\nIn the early 1980s, Adrien Douady and John Hubbard proved that the Mandelbrot set is connected. Despite its extraordinary complexity, it consists of a single piece. They conjectured that it is also locally connected.\n\nThe distinction is easier to see with a comb. Draw a horizontal line segment from 0 to 1. Add vertical teeth of height 1 at positions\n\n0, 1, ½, ⅓, ¼, ⅕, …\n\nThe tips of the teeth at 0 and 10⁻⁹ are just a billionth of a unit apart. To get from one to the other along the comb, you have to travel 2.000000001 units.\n\nZoom in on the tip of any tooth except the one at zero and eventually all the other teeth disappear from view. Zoom in on the tip at zero and infinitely many teeth remain visible, long after the base connecting them has disappeared.\n\nDouady and Hubbard conjectured that nothing like this happens anywhere in the Mandelbrot set. Around every point, however closely you zoom in, there’s a connected neighborhood small enough to fit inside your view.\n\nZooming into the Mandelbrot set reveals miniature, distorted copies of the entire set. Some points belong to infinitely many nested copies. One of the challenges is to prove that these copies shrink down to a single point.\n\nJean-Christophe Yoccoz proved local connectivity at points belonging to only finitely many such copies. Dzmitry Dudko and Mikhail Lyubich later proved it for an important class of infinitely nested copies. Jaswal reports settling the remaining cases.\n\nLebesgue measure of the boundary of the Mandelbrot set\n#278 overall · #18 in Probability, Ergodic Theory & Dynamics\n\nIn 1998, the Annals of Mathematics published Mitsuhiro Shishikura’s proof that the boundary of the Mandelbrot set has Hausdorff dimension exactly 2, the largest possible for any subset of the plane.\n\nImagine drawing just the boundary on an n × n grid covering the Mandelbrot set. Color every pixel that touches the boundary.\n\nShishikura’s theorem implies that for all sufficiently large n, more than n^1.99 pixels will be colored. Replace 1.99 with 1.999999 or any fixed number less than 2 and the statement still holds.\n\nJaswal’s result would mean that the percentage of pixels colored approaches zero.\n\nFor comparison, n²/log n grows faster than n^1.999999, yet dividing it by the total number of pixels gives 1/log n, which tends to zero.\n\nThe proof uses the Lebesgue density theorem. If a set has positive area, then at almost every point in the set, the set fills nearly 100% of a sufficiently small disk centered there.\n\nAt every point belonging to infinitely many nested copies, Jaswal reports finding arbitrarily small disks centered at that point, each containing a smaller disk entirely inside the Mandelbrot set, away from its boundary.\n\nCrucially, the ratio of the two radii stays above some fixed positive number along this sequence of disks.\n\nIf the smaller disk’s radius is at least one-tenth of the larger disk’s radius, at least 1% of the area is free of boundary points. However far you zoom in, there will be scales at which the boundary occupies at most 99% of the disk.\n\nEven a radius ratio of one in a trillion would suffice.\n\nAn earlier theorem of Shishikura takes care of the remaining boundary points.\n\nThe mathematical audit\n\nEight AI reviewers worked in parallel, followed by a coordinating review. They tracked 323 applications of mathematical results across four preprints and a supplementary file. Of these, 28 initially needed additional justification or source checks. The audit reports resolving all 28.\n\nThe clearest omission the reviewers identified in Jaswal’s papers was on page 156 of the paper on satellite parameters. The audit supplies the missing argument in a few lines.\n\nIn another case, the reviewers found a counterexample to an inequality in their own earlier analysis. Jaswal’s original paper had used the correct bound.\n\nThe audit covers the December 21 manuscripts with the reviewers’ additional arguments. It carries no independent human expert endorsement or formal proof certificate. Jaswal released a further revision on December 22.\n\nJaswal’s paper\nhttps://t.co/hUdsZ3Yn4E\n\nShishikura’s proof of Hausdorff dimension 2\nhttps://t.co/0uOfdJdko0\n\nGlazer’s mathematical audit\nhttps://t.co/yykD4ZIB2i\n\nWhich errors were in the original papers\nhttps://t.co/ZGJw174B0G",
+    "links": [
+      {
+        "url": "https://doi.org/10.5281/zenodo.25542974",
+        "kind": "source",
+        "label": "Jaswal paper (Zenodo)"
+      },
+      {
+        "url": "https://github.com/elliotglazer/mlc-audit",
+        "kind": "repo",
+        "label": "GitHub elliotglazer/mlc-audit"
+      }
+    ]
+  },
+  {
+    "id": "2135565242637648030",
+    "username": "LechMazur",
+    "name": "Lech Mazur",
+    "subject": "Math",
+    "createdAt": "2026-12-23T02:36:45.000Z",
+    "likes": 14,
+    "reposts": 0,
+    "quotes": 0,
+    "replies": 0,
+    "views": 1087,
+    "text": "Alex Gerko has posted a 56-page paper settling two problems on ProofAtlas’s December 22 Top 500 Open Problems in Mathematics (https://t.co/g02hjA0ecE). It gives a negative answer to Smale’s 13th problem (#78) and disproves Koiran’s real τ-conjecture (#231). Both results have been formalized in Lean.\n\nGerko says he used OpenAI’s Codex to develop the mathematics, write and check the formal proof, review the literature and prepare the manuscript. Two ideas used in both proofs came from an earlier paper on 3-SAT by Anthropic’s Claude.\n\nUnder “Human understanding,” Gerko’s submission to Hexagon says “no parts.”\n\nSmale’s 13th problem\n#78 overall · #4 in Probability, Ergodic Theory & Dynamics\n\nImagine a point circling the origin at a constant angular speed. As it goes around, it can also drift inward or outward. Let r be its distance from the origin and use this cubic from Gerko’s paper to determine how fast it drifts.\n\nP(x) = 1 − x/4 + x²/4⁴ − x³/4⁹\nr′ = r P(r²)\n\nStart the point exactly 8 units from the origin. Since P(64) = 1 − 16 + 16 − 1 = 0, it stays on the circle of radius 8 forever. Nudge it slightly inward and it spirals inward. Nudge it slightly outward and it spirals outward.\n\nThat circle is an isolated closed trajectory, called a limit cycle. There are two others. At distances 1, 4, 16 and 64 the point drifts outward, inward, outward and inward, respectively. The drift must vanish somewhere between each successive pair. A cubic has at most three roots, so we’ve found all three circles.\n\nWritten in ordinary x and y coordinates, this system has degree seven. Each additional circle we create this way costs two more degrees. A million circles would take degree 2,000,001.\n\nIn 1998, Stephen Smale asked whether the number of limit cycles of a planar polynomial system of degree d could always be bounded by d raised to some fixed power.\n\nOn October 6, OpenAI released a proof that for each fixed degree there’s a finite upper bound. Gerko’s paper shows that this upper bound must grow faster than every polynomial.\n\nFor every sufficiently large degree d, there’s a system with more than\n\nd^(c√(log log d))\n\nlimit cycles, all nested inside one another. Here c is a fixed positive constant. The exponent grows extraordinarily slowly, but eventually exceeds 1,000. So even d¹⁰⁰⁰ is too small. Replace 1,000 with a trillion and the same conclusion holds.\n\nDetermining the exact maximum and possible arrangements of the cycles remains open. That’s the second part of Hilbert’s sixteenth problem, ranked #23 overall.\n\nKoiran’s real τ-conjecture\n#231 overall · #40 in Theoretical Computer Science\n\nReturn to the cubic that gave us the circle of radius 8. Continue the pattern, alternating signs and using successive squares as the exponents of 4 in the denominators.\n\n1 − x/4 + x²/4⁴ − x³/4⁹ + x⁴/4¹⁶ − x⁵/4²⁵ + …\n\nStop after 2²⁰ terms. The signs alternate at successive powers of 16, giving exactly 1,048,575 distinct positive roots.\n\nOnly one is rational. It’s 4 raised to the power 1,048,575, an integer with 631,306 digits.\n\nThe hard part is finding a short way to write the polynomial. To see how much space multiplication can save, take a simpler example.\n\n(1 + x)(1 + x²)(1 + x⁴) … (1 + x⁵²⁴²⁸⁸)\n\nThere are 20 factors with two terms each. Expanding the product gives every power of x from 0 through 1,048,575 exactly once. Every integer in that range has a unique binary representation, which tells you which factors to take the x terms from.\n\nFor example, x¹³ comes from choosing x, x⁴ and x⁸ from three factors and 1 from the remaining seventeen.\n\nFor a sum of products like this, multiply the number of products by the number of factors per product and the maximum number of terms per factor. Here that gives 1 × 20 × 2 = 40.\n\nIn 2010, Pascal Koiran conjectured that the number of distinct real roots of any nonzero polynomial written this way is bounded by a fixed polynomial in that measure of size, however large the exponents and coefficients are.\n\nThe product above expands to more than a million terms but has just one real root, −1.\n\nGerko’s paper finds compact expressions for the much harder family with 2ⁿ − 1 distinct positive roots. As n grows, the number of roots eventually exceeds every fixed power of the expression’s size.\n\nThe Shub–Smale τ-conjecture (#161), which concerns integer roots, remains open.\n\nHow the two problems are connected\n\nIn the example at the beginning of this post, the polynomial with 1,048,575 positive roots would give us 1,048,575 circular limit cycles. The resulting system would have degree 2,097,151.\n\nThe new construction takes advantage of the fact that a point can move inward and outward during a revolution and still return to exactly where it started.\n\nBoth proofs use the same method to shorten polynomial expressions. For Smale’s problem, the paper uses a more deeply nested version to control the difference between the starting and ending distances after one revolution. Each positive root gives rise to a separate limit cycle.\n\nThe crucial advance is that the degree of the system can be bounded in terms of the size and structure of the compact expression, regardless of how enormous the individual powers of x are.\n\nIndependent verification\n\nIn a separate run, Codex replayed the main Smale proof through Lean’s kernel. The proof checker con-ron accepted all 57,726 records in that file and 59,096 in a second file containing both results.\n\nCodex extracted the theorem statements and definitions from the published proof files and checked that they cover the precise problems on ProofAtlas. Both files use only Lean’s three standard axioms. These checks used the published proof files without rebuilding the full project from source.\n\nhttps://t.co/T7tvhdOjxM\nhttps://t.co/2LWfZtfLyH\nhttps://t.co/8XDhNorAOr\nhttps://t.co/TWZlOVvg3c\nhttps://t.co/NfMlE64UTA\nhttps://t.co/nYcijp70dO",
+    "links": [
+      {
+        "url": "https://hexagonmath.org/2612.06171v1",
+        "kind": "source",
+        "label": "Gerko paper (Hexagon)"
+      },
+      {
+        "url": "https://github.com/agerko1729/smale13/tree/d8f0c15325206f3a24cb9a4f20bdf2bebcea023b",
+        "kind": "repo",
+        "label": "GitHub agerko1729/smale13"
+      }
+    ]
+  },
+  {
+    "id": "2135780179980992920",
+    "username": "SpaceX",
+    "name": "SpaceX",
+    "subject": "Science",
+    "createdAt": "2026-12-23T16:50:50.000Z",
+    "likes": 23814,
+    "reposts": 3941,
+    "quotes": 766,
+    "replies": 737,
+    "views": 2183782,
+    "text": "Starship 43 landing burn and catch on Flight 16 https://t.co/zOn1p9yTOx",
+    "links": []
+  },
+  {
+    "id": "2135829560469991617",
+    "username": "NASA",
+    "name": "NASA",
+    "subject": "Science",
+    "createdAt": "2026-12-23T20:07:03.000Z",
+    "likes": 3848,
+    "reposts": 721,
+    "quotes": 58,
+    "replies": 127,
+    "views": 316121,
+    "text": "Look up around sunset tonight, Dec. 23, to see the supermoon! Supermoons happen when a full moon occurs near the closest part of its orbit around Earth.\n\nThis is a previously unreleased photo of the Moon taken by the Artemis II astronauts during their mission. https://t.co/VNTsx7CSst",
+    "links": []
+  },
+  {
+    "id": "2135802354599448944",
+    "username": "NASA",
+    "name": "NASA",
+    "subject": "Science",
+    "createdAt": "2026-12-23T18:18:57.000Z",
+    "likes": 2346,
+    "reposts": 275,
+    "quotes": 30,
+    "replies": 99,
+    "views": 352576,
+    "text": "We're preparing to send a trio of three-legged drones to the lunar South Pole, where they'll survey terrain that astronauts and rovers can't reach.\n\nLearn the latest about our MoonFall mission, targeted to launch by the end of 2028: https://t.co/7WsXGg6t0c https://t.co/Yk6wkg2iI7",
+    "links": [
+      {
+        "url": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
+        "kind": "source",
+        "label": "NASA MoonFall"
+      }
+    ]
+  },
+  {
+    "id": "2135760750429835670",
+    "username": "GoogleResearch",
+    "name": "Google Research",
+    "subject": "Science",
+    "createdAt": "2026-12-23T15:33:38.000Z",
+    "likes": 1570,
+    "reposts": 214,
+    "quotes": 62,
+    "replies": 32,
+    "views": 107972,
+    "text": "Today we announce an AI system for NMR structure elucidation. By combining chemistry rules, physical simulation, and collaborative agents, this system achieved 95% top-1 and 100% top-3 exact structure match rates in experiments. Learn more: https://t.co/bAIh6DooGf",
+    "links": [
+      {
+        "url": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/",
+        "kind": "article",
+        "label": "Google Research blog"
+      }
+    ]
+  },
+  {
+    "id": "2135752291105837425",
+    "username": "ESA_Webb",
+    "name": "ESA Webb Telescope",
+    "subject": "Science",
+    "createdAt": "2026-12-23T15:00:01.000Z",
+    "likes": 287,
+    "reposts": 44,
+    "quotes": 0,
+    "replies": 4,
+    "views": 8767,
+    "text": "Here lie some of the first stars to form 👴⭐\n\nResearchers using Webb have found a galaxy that contains some of the earliest stars to form in the Universe. These stars are ‘pristine’, without elements heavier than hydrogen and helium. 1/2 https://t.co/ttJK5Y5V8f",
+    "links": []
+  },
+  {
+    "id": "2135676037564379616",
+    "username": "Nature",
+    "name": "nature",
+    "subject": "Science",
+    "createdAt": "2026-12-23T09:57:00.000Z",
+    "likes": 155,
+    "reposts": 38,
+    "quotes": 6,
+    "replies": 9,
+    "views": 26087,
+    "text": "Nature research paper: Projected AMOC weakening linked to numerical rather than physical mixing\n\nhttps://t.co/sayeFvi4VH",
+    "links": [
+      {
+        "url": "https://www.nature.com/articles/s41586-026-11446-y",
+        "kind": "journal",
+        "label": "Nature paper"
+      }
+    ]
+  },
+  {
+    "id": "2135792307106382306",
+    "username": "ScienceMagazine",
+    "name": "Science Magazine",
+    "subject": "Science",
+    "createdAt": "2026-12-23T17:39:01.000Z",
+    "likes": 61,
+    "reposts": 11,
+    "quotes": 1,
+    "replies": 5,
+    "views": 10875,
+    "text": "Stone tools from three sites in southern Oman suggest a “stalled” human expansion wave out of Africa 100,000 years ago, according to a new study in Science. \n\nLearn more: https://t.co/NWSqmcxFJs https://t.co/0NHFOFB6bh",
+    "links": [
+      {
+        "url": "https://www.science.org/doi/10.1126/science.aeg9511",
+        "kind": "journal",
+        "label": "Science"
+      }
+    ]
+  },
+  {
+    "id": "2135650428154941510",
+    "username": "ScienceMagazine",
+    "name": "Science Magazine",
+    "subject": "Science",
+    "createdAt": "2026-12-23T08:15:15.000Z",
+    "likes": 58,
+    "reposts": 9,
+    "quotes": 9,
+    "replies": 5,
+    "views": 21245,
+    "text": "Eating “battery noodles” could make long-term implantable medical devices less invasive by replacing bulky batteries with tiny, ingestible power sources, according to a new Science study using animal models. \n\nThe innovative “eat-to-power” system uses biodegradable, magnetically guided, noodle-shaped batteries that can be swallowed daily to provide power to implanted electronics.\n\nLearn more: https://t.co/ykI49y3pfT",
+    "links": [
+      {
+        "url": "https://www.science.org/doi/10.1126/science.aec8672",
+        "kind": "journal",
+        "label": "Science"
+      }
+    ]
+  },
+  {
+    "id": "2135793003688288338",
+    "username": "OpenAI",
+    "name": "OpenAI",
+    "subject": "CS",
+    "createdAt": "2026-12-23T17:41:47.000Z",
+    "likes": 11895,
+    "reposts": 863,
+    "quotes": 664,
+    "replies": 956,
+    "views": 1299356,
+    "text": "What you are about to see was created collaboratively between humans and GPT-Ada, one of our Voyager models.\n\nhttps://t.co/RJcWuzqyjP https://t.co/0SALyl93PJ",
+    "links": [
+      {
+        "url": "https://openai.com/index/animating-worlds/",
+        "kind": "source",
+        "label": "OpenAI"
+      }
+    ]
+  },
+  {
+    "id": "2135813347052536029",
+    "username": "GoogleDeepMind",
+    "name": "Google DeepMind",
+    "subject": "CS",
+    "createdAt": "2026-12-23T19:02:38.000Z",
+    "likes": 1102,
+    "reposts": 82,
+    "quotes": 21,
+    "replies": 84,
+    "views": 67472,
+    "text": "In 2026, we made @Antigravity more useful for everyday research: helping teams analyze papers, decode chemical data, design potential new medicines, and study human DNA. 🧵 https://t.co/KpYJ7dSM5i",
+    "links": []
+  },
+  {
+    "id": "2135767386313920833",
+    "username": "PrimeIntellect",
+    "name": "Prime Intellect",
+    "subject": "CS",
+    "createdAt": "2026-12-23T16:00:00.000Z",
+    "likes": 534,
+    "reposts": 72,
+    "quotes": 8,
+    "replies": 14,
+    "views": 23580,
+    "text": "Our full technical report for INTELLECT-4 is now available on alphaXiv\n\nhttps://t.co/jOKZi4gNYa https://t.co/Ltf6nH0R67 https://t.co/xMMobVSxBA",
+    "links": [
+      {
+        "url": "https://www.alphaxiv.org/pdf/2612.intellect-4-technical-report",
+        "kind": "source",
+        "label": "INTELLECT-4 report (alphaXiv)"
+      }
+    ]
+  },
+  {
+    "id": "2135563551267815872",
+    "username": "github",
+    "name": "GitHub",
+    "subject": "CS",
+    "createdAt": "2026-12-23T02:30:02.000Z",
+    "likes": 1194,
+    "reposts": 108,
+    "quotes": 21,
+    "replies": 54,
+    "views": 81516,
+    "text": "Git 2.98 speeds up pushes into large repositories and improves performance for repositories sharing objects through alternates, while the project prepares for Git 3.0.\n\nLearn more ⬇️\nhttps://t.co/ekhqQRKhH9",
+    "links": [
+      {
+        "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
+        "kind": "article",
+        "label": "GitHub blog"
+      }
+    ]
+  },
+  {
+    "id": "2135814216279851164",
+    "username": "jacobli99",
+    "name": "Jacob X. Li",
+    "subject": "CS",
+    "createdAt": "2026-12-23T19:06:05.000Z",
+    "likes": 186,
+    "reposts": 42,
+    "quotes": 8,
+    "replies": 14,
+    "views": 13351,
+    "text": "Everyday, AI agents spend millions of tokens going through your files to rediscover who you are and what you're working on, often several times!\nWhy can't they *study* those same files and develop lasting expertise upfront? This is the question behind our new paper, **Machine Studying**.\n\nMuch of the work on RSI assumes someone has already figured out what's worth learning and how to measure progress. But often all I have is a corpus of documents, e.g. the literature in an emerging field, the source code and documentation of a new library, or a collection of technical manuals for a proprietary system.\n\nHow should an agent actually study such a corpus? And how do I tell if it's developed expertise in a domain I know very little about myself?\n\nToday we're releasing the full paper, building on the initial blog we shared in June 2026, with:\n\n+ A scalable, fully automated data recipe methodology for benchmark construction to evaluate domain expertise without domain experts\n+ A new benchmark: StudyBench-v1.0 across 7 repositories.\n+ More studying algorithms that actually work!",
+    "links": []
+  },
+  {
+    "id": "2135783751825428877",
+    "username": "omarsar0",
+    "name": "elvis",
+    "subject": "CS",
+    "createdAt": "2026-12-23T17:05:02.000Z",
+    "likes": 84,
+    "reposts": 15,
+    "quotes": 3,
+    "replies": 31,
+    "views": 6745,
+    "text": "Banger report from Prime Intellect on training open agentic models.\n\nThey hold the INTELLECT-4 weights fixed and swap only the harness. On a Terminal-Bench subset, their own prime-agent harness scores 71.6% at $0.067 per episode.\n\nFor comparison, Claude Code scores 66.7% at $0.192.\n\nINTELLECT-4 is a 284B MoE model post-trained from DeepSeek-V4-Flash-Base. It went through SFT, and then 1,130 asynchronous RL steps over 9.5 days on 456 B200 GPUs.\n\nIt was trained mainly in nano-rlm, the training version of prime-agent, where it writes Python in a persistent kernel, calls tools from code, compacts its own context, and hands subtasks to sub-agents.\n\nAcross 14 agentic benchmarks, it beats DeepSeek-V4-Flash-0731, which starts from the same base, on 13. It ranks first overall among six open-weight models and sits on the cost-versus-score Pareto frontier.\n\nPaper: https://t.co/cfpQphkjEa\n\nChat with Paper: https://t.co/RCRHAKH7VA",
+    "links": [
+      {
+        "url": "https://arxiv.org/abs/2612.35428",
+        "kind": "arxiv",
+        "label": "arXiv 2612.35428"
+      },
+      {
+        "url": "https://academy.dair.ai/papers/intellect-4-2612.35428",
+        "kind": "article",
+        "label": "DAIR paper page"
+      }
+    ]
+  },
+  {
+    "id": "2135779495403458942",
+    "username": "omarsar0",
+    "name": "elvis",
+    "subject": "CS",
+    "createdAt": "2026-12-23T16:48:07.000Z",
+    "likes": 79,
+    "reposts": 8,
+    "quotes": 1,
+    "replies": 26,
+    "views": 6218,
+    "text": "Interesting report on agent memory.\n\nMemoraX AI trained a dedicated model that decides what an agent should save to memory. \n\nIf an agent saves \"send the timeline\" but drops \"revised,\" that detail is gone for good.\n\nThis matters because agents typically reuse what they saved to act later. A detail lost at write time could easily turn into a wrong action days later. \n\nBetter retrieval can't fix this problem.\n\nMemoraX W1 is trained to keep details like \"revised\" when it writes a memory. Each memory also links back to the message it came from. The agent can then check that message before it acts.\n\nMemoraX W1 comes as two 9B writers. One keeps more detail. The other writes shorter records to save storage.\n\nRL made this possible. On MemoraX's own benchmark, the score went from 63.92 after fine-tuning to 75.54 after RL.\n\nThe shorter writer used 52.1% less storage than the detailed one. Accuracy dropped only 3.13 points.\n\nhttps://t.co/bY5v79i2ls",
+    "links": [
+      {
+        "url": "https://arxiv.org/abs/2612.37536",
+        "kind": "arxiv",
+        "label": "arXiv 2612.37536"
+      }
+    ]
+  },
+  {
+    "id": "2135758915560247569",
+    "username": "shashank_r12",
+    "name": "Shashank Rajput",
+    "subject": "CS",
+    "createdAt": "2026-12-23T15:26:20.000Z",
+    "likes": 64,
+    "reposts": 18,
+    "quotes": 0,
+    "replies": 5,
+    "views": 2778,
+    "text": "1/7 🧵 In our new paper, we compared three residual-stream techniques recently adopted by frontier open models: mHC, Block Attention Residuals and Gated Residuals.\nTwo findings surprised us:\n⚡️ Giving every layer direct access to the original token embedding saves ~11% of training FLOPs at matched validation loss, with just a few lines of code! We call these Embedding Skip Connections (ESC). They also compose well with mHC, Attention Residuals and Gated Residuals, letting lighter configurations match the performance of heavier ones!\n⏱️ The method that saved the most FLOPs wasn’t the one that saved the most training time!\nExcited to share this work led by Natalie during her internship at FAIR!\n📄 https://t.co/DMmTcW6i1m",
+    "links": [
+      {
+        "url": "https://arxiv.org/abs/2612.36000",
+        "kind": "arxiv",
+        "label": "arXiv 2612.36000"
+      }
+    ]
+  },
+  {
+    "id": "2135677243108315622",
+    "username": "ilyasergey",
+    "name": "Ilya Sergey",
+    "subject": "CS",
+    "createdAt": "2026-12-23T10:01:48.000Z",
+    "likes": 59,
+    "reposts": 13,
+    "quotes": 1,
+    "replies": 0,
+    "views": 1998,
+    "text": "Our paper on Lasso, a fast, fully verified LTL model checker in Lean, got into TACAS'27!\n\nIt ships with Veil and outperforms TLA+/TLC on most liveness benchmarks, especially those with explicit fairness constraints.\n\nPaper: https://t.co/38pwmXlvns\nCode: https://t.co/Mt9SRa5wVU https://t.co/ZuJAI0k46v",
+    "links": [
+      {
+        "url": "https://verse-lab.org/papers/lasso.pdf",
+        "kind": "source",
+        "label": "Lasso paper"
+      },
+      {
+        "url": "https://github.com/verse-lab/lasso",
+        "kind": "repo",
+        "label": "GitHub verse-lab/lasso"
+      }
+    ]
+  }
+]
